@@ -12,7 +12,7 @@
 >
 > „4a) Napríklad zákon č. 331/2005 Z. z. o orgánoch štátnej správy vo veciach drogových prekurzorov a o zmene a doplnení niektorých zákonov, Nariadenie Rady (ES) č. 111/2005, ktorým sa ustanovujú pravidlá sledovania obchodu s drogovými prekurzormi medzi Spoločenstvom a tretími krajinami z 22. decembra 2004 (Ú. v. EÚ L 022 z 26.1.2005) a Nariadenie Európskeho parlamentu a Rady (ES) č. 273/2004 z 11. februára 2004 o drogových prekurzoroch (Ú. v. EÚ L 047 z 18.2.2004).“.
 
-Článok II dopĺňa zákon č. 652/2004 Z. z. o orgánoch štátnej správy v colníctve. V § 3 ods. 1 písm. a) tohto zákona sa za slová „s tretími štátmi“ dopĺňajú slová „a na vnútornom trhu, ak tak ustanovujú osobitné predpisy“, s poznámkou pod čiarou 4a, ktorá ako príklad uvádza práve zákon č. 331/2005 Z. z. a nariadenia (ES) č. 111/2005 a (ES) č. 273/2004.
+Článok II dopĺňa zákon č. 652/2004 Z. z. o orgánoch štátnej správy v colníctve a o zmene a doplnení niektorých zákonov. V § 3 ods. 1 písm. a) tohto zákona sa za slová „s tretími štátmi“ dopĺňajú slová „a na vnútornom trhu, ak tak ustanovujú osobitné predpisy“, s poznámkou pod čiarou 4a, ktorá ako príklad uvádza práve zákon č. 331/2005 Z. z. a nariadenia (ES) č. 111/2005 a (ES) č. 273/2004.
 
 Zmysel zmeny spočíva v tom, že colné orgány pôvodne pôsobili v oblasti obchodu s tretími štátmi. Kontrola drogových prekurzorov si však vyžaduje ich pôsobenie aj vo vnútri Únie – napríklad pri preprave určených látok medzi Slovenskou republikou a iným členským štátom [§ 5 ods. 3 písm. a) bod 1 čl. I] alebo pri dohľade nad zneškodňovaním zhabaných látok (§ 8 čl. I). Článok II tak vytvoril v kompetenčnom zákone colnej správy výslovný základ pre úlohy na vnútornom trhu, ktoré im zveruje článok I.
 
@@ -74,7 +74,7 @@ Ani pri tomto článku komentár nevykladá aktuálne znenie novelizovaného pre
 >
 > 2. V § 64 ods. 1 písm. a) sa za slovo „farmácie“ dopĺňajú slová „a drogových prekurzorov“.
 
-Článok VI doplnil zákon č. 140/1998 Z. z. o liekoch a zdravotníckych pomôckach. Podľa bodu 1 sa v § 58 ods. 2 za slovo „farmácie“ vkladajú slová „a drogových prekurzorov“ s poznámkou pod čiarou 19aa odkazujúcou na zákon č. 331/2005 Z. z. Podľa bodu 2 sa rovnaké slová dopĺňajú v § 64 ods. 1 písm. a).
+Článok VI doplnil zákon č. 140/1998 Z. z. o liekoch a zdravotníckych pomôckach a o zmene zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov a o zmene a doplnení zákona Národnej rady Slovenskej republiky č. 220/1996 Z. z. o reklame v znení neskorších predpisov. Podľa bodu 1 sa v § 58 ods. 2 za slovo „farmácie“ vkladajú slová „a drogových prekurzorov“ s poznámkou pod čiarou 19aa odkazujúcou na zákon č. 331/2005 Z. z. Podľa bodu 2 sa rovnaké slová dopĺňajú v § 64 ods. 1 písm. a).
 
 Cieľom zmeny bolo premietnuť do vtedajšieho zákona o liekoch, že Štátny ústav pre kontrolu liečiv vykonáva aj štátnu správu vo veciach drogových prekurzorov, ako mu to zveruje článok I (§ 2 písm. a) a § 3). Aktuálne poznámky pod čiarou [3] a [12] v článku I však už neodkazujú na zákon č. 140/1998 Z. z., ale na zákon č. 362/2011 Z. z. o liekoch a zdravotníckych pomôckach a o zmene a doplnení niektorých zákonov; postavenie ústavu a jeho pôsobnosť v oblasti liekov sa preto pri aplikácii článku I posudzuje podľa tohto predpisu.
 

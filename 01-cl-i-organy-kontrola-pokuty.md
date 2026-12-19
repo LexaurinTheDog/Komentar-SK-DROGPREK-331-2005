@@ -40,11 +40,11 @@ Pre aplikačnú prax z toho vyplýva, že pri riešení konkrétnej veci treba v
 
 Ustanovenie taxatívne vymenúva orgány štátnej správy, ktoré vykonávajú štátnu správu vo veciach drogových prekurzorov, a zavádza pre ne legislatívne skratky používané v celom zákone: „ústav“, „ministerstvo zdravotníctva“, „ministerstvo vnútra“ a „finančné riaditeľstvo“.
 
-Písmeno a) zveruje časť pôsobnosti Štátnemu ústavu pre kontrolu liečiv. Poznámka pod čiarou [3] odkazuje na § 129 zákona č. 362/2011 Z. z. o liekoch a zdravotníckych pomôckach, ktorý ústav zriaďuje a upravuje jeho postavenie. Ústav je v systéme zákona povoľovacím orgánom a prvostupňovým kontrolórom prevádzkovateľov (§ 3).
+Písmeno a) zveruje časť pôsobnosti Štátnemu ústavu pre kontrolu liečiv. Poznámka pod čiarou [3] odkazuje na § 129 zákona č. 362/2011 Z. z. o liekoch a zdravotníckych pomôckach a o zmene a doplnení niektorých zákonov, ktorý ústav zriaďuje a upravuje jeho postavenie. Ústav je v systéme zákona povoľovacím orgánom a prvostupňovým kontrolórom prevádzkovateľov (§ 3).
 
 Písmeno b) určuje Ministerstvo zdravotníctva Slovenskej republiky. Ministerstvo je ústredným orgánom tejto agendy: vydáva vývozné a dovozné povolenia, vedie evidencie, komunikuje s Európskou komisiou a predovšetkým ako jediný orgán ukladá pokuty podľa § 9 (§ 4). Prechodné ustanovenie § 10b ukazuje, že túto pôsobnosť pred 1. januárom 2026 vykonávalo Ministerstvo hospodárstva Slovenskej republiky.
 
-Písmeno c) a d) zahŕňajú represívno-bezpečnostnú zložku – Ministerstvo vnútra Slovenskej republiky a orgány finančnej správy, teda Finančné riaditeľstvo Slovenskej republiky, colné úrady a Kriminálny úrad finančnej správy (poznámka [4] odkazuje na zákon č. 35/2019 Z. z. o finančnej správe). Ministerstvo vnútra a finančné riaditeľstvo vykonávajú úlohy podľa § 5 ods. 1 a spoločne zriaďujú spoločné pracovisko na sledovanie drogových prekurzorov (§ 5 ods. 2). Colné úrady a Kriminálny úrad finančnej správy majú osobitné kontrolné a colné oprávnenia (§ 5 ods. 3 až 5).
+Písmeno c) a d) zahŕňajú represívno-bezpečnostnú zložku – Ministerstvo vnútra Slovenskej republiky a orgány finančnej správy, teda Finančné riaditeľstvo Slovenskej republiky, colné úrady a Kriminálny úrad finančnej správy (poznámka [4] odkazuje na zákon č. 35/2019 Z. z. o finančnej správe a o zmene a doplnení niektorých zákonov). Ministerstvo vnútra a finančné riaditeľstvo vykonávajú úlohy podľa § 5 ods. 1 a spoločne zriaďujú spoločné pracovisko na sledovanie drogových prekurzorov (§ 5 ods. 2). Colné úrady a Kriminálny úrad finančnej správy majú osobitné kontrolné a colné oprávnenia (§ 5 ods. 3 až 5).
 
 Výpočet v § 2 je uzavretý v tom zmysle, že iné orgány nevykonávajú štátnu správu vo veciach drogových prekurzorov. Zákon však na ne nezabúda: § 6 ods. 3 ukladá ďalším orgánom (napr. orgánom inšpekcie práce, ministerstvu obrany, Hasičskému a záchrannému zboru) oznamovaciu povinnosť, ak pri plnení vlastných úloh zistia nedostatky pri zaobchádzaní s určenými látkami. Tieto orgány tak nie sú orgánmi štátnej správy podľa § 2, ale pôsobia ako zdroj informácií pre ministerstvo zdravotníctva, ústav a spoločné pracovisko.
 
@@ -398,13 +398,13 @@ Príklad: Pri kontrole ústav zistí nesúlad medzi evidenciou a skutočným sta
 
 *Poznámka pod čiarou:* [44] Zákon č. 79/2015 Z. z. o odpadoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
 
-Paragraf 8 rieši naloženie s určenými látkami, ktoré boli zhabané alebo prepadli v prospech štátu. Poznámka [42] odkazuje na § 70 až § 84 zákona č. 199/2004 Z. z. (Colný zákon), ktoré upravujú tieto inštitúty. Úlohou § 8 je zabezpečiť, aby sa takéto látky nedostali späť do nelegálneho obehu.
+Paragraf 8 rieši naloženie s určenými látkami, ktoré boli zhabané alebo prepadli v prospech štátu. Poznámka [42] odkazuje na § 70 až § 84 zákona č. 199/2004 Z. z. Colný zákon a o zmene a doplnení niektorých zákonov, ktoré upravujú tieto inštitúty. Úlohou § 8 je zabezpečiť, aby sa takéto látky nedostali späť do nelegálneho obehu.
 
 Odsek 1 pripúšťa dve formy naloženia: predaj prevádzkovateľovi alebo zneškodnenie pod dohľadom colných úradov. Náklady znáša prevádzkovateľ alebo ten, komu bola látka zhabaná a kto ju držal alebo vlastnil v rozpore so zákonom alebo nariadeniami. Ide o uplatnenie princípu, že náklady spojené s protiprávnym stavom nesie ten, kto ho spôsobil, a nie štát.
 
 Odseky 2 až 4 obmedzujú okruh nadobúdateľov a zneškodňovateľov podľa kategórie látky. Colný úrad môže predať určenú látku kategórie 1 len držiteľovi povolenia a látku kategórie 2 len držiteľovi registrácie (odsek 2; poznámka [10] odkazuje na úniové pravidlá povoľovania a registrácie). Zneškodniť látku kategórie 1 môže len držiteľ povolenia (odsek 3); látku kategórie 2 v množstve vyššom ako prahové množstvá podľa prílohy II nariadenia (ES) č. 273/2004 len držiteľ registrácie (odsek 4). Pri menších množstvách kategórie 2 a pri látkach kategórie 3 zákon osobitné požiadavky na zneškodňovateľa neustanovuje.
 
-Odsek 5 určuje, že určené látky sa zneškodňujú ako odpad podľa zákona č. 79/2015 Z. z. o odpadoch (poznámka [44]). Na zneškodnenie sa tak popri tomto zákone uplatnia aj všeobecné odpadové pravidlá.
+Odsek 5 určuje, že určené látky sa zneškodňujú ako odpad podľa zákona č. 79/2015 Z. z. o odpadoch a o zmene a doplnení niektorých zákonov (poznámka [44]). Na zneškodnenie sa tak popri tomto zákone uplatnia aj všeobecné odpadové pravidlá.
 
 Na § 8 nadväzuje § 10a ods. 2, podľa ktorého osoba odoberajúca určené látky kategórie 2 na ich legálne spracovanie alebo zneškodnenie sa považuje za prevádzkovateľa zúčastneného pri uvádzaní na trh; vzťahujú sa na ňu teda povinnosti prevádzkovateľa.
 
